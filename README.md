@@ -108,7 +108,7 @@ The tests cover MIME parsing, reply threading headers, rule-based triage, VIP an
 
 ## Want this running on your team's inbox?
 
-**[AI Xperts Hub](https://aixpertshub.com)** builds custom AI automation and AI agents for companies worldwide. We tune the triage to your business, connect your CRM and task tools, and set it up for shared inboxes.
+**[AI Xperts Hub](https://aixpertshub.com)** is a video production studio for brands and agencies (AI video ads, motion graphics, product films and editing) with an AI automation team that builds systems like this one. We tune the triage to your business, connect your CRM and task tools, and set it up for shared inboxes.
 
 **[Get in touch at aixpertshub.com](https://aixpertshub.com)**
 
